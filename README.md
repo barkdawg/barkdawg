@@ -1,5 +1,6 @@
-## Hi there 👋
-
+<p align="left">
+  <img src="https://api.boot.dev/v1/users/public/255feac2-fd94-4112-bb23-842f017c1a0f/thumbnail" >
+</p>
 <!--
 **barkdawg/barkdawg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
